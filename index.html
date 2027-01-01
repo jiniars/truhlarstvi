@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Truhlářství Lukáš Krouský</title>
+<meta name="claude:search" content="Web Truhlářství Lukáš Krouský, které vyrábí nábytek z lamina na míru: kuchyně, skříně, stoly, postele a interiérový nábytek. Každý produkt má vlastní galerii fotek, stránka odkazuje na vzorník barev Egger a končí poptávkovým formulářem. Minimalistický vzhled v barvách ořechu, bílé a smaragdové s plynulými animacemi. Firemní web, landing page.">
+<meta name="description" content="Truhlářství Lukáš Krouský: kuchyně, skříně, stoly, postele a interiérový nábytek z lamina na míru.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300..600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+
+<header id="hlavicka">
+  <a class="logo" href="#uvod" aria-label="Truhlářství Lukáš Krouský, na začátek stránky">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28V4M10 28V15c0-6 12-6 12 0v13M16 28V18M28 28V4M10 9c2-6 10-6 12 0"/></svg>
+    <span>Truhlářství <b>Lukáš Krouský</b></span>
+  </a>
+  <nav id="menu" aria-label="Hlavní navigace">
+    <a href="#kuchyne">Kuchyně</a>
+    <a href="#skrine">Skříně</a>
+    <a href="#stoly">Stoly</a>
+    <a href="#postele">Postele</a>
+    <a href="#interier">Interiér</a>
+    <a href="#barvy">Barvy</a>
+    <a class="btn" href="#poptavka">Poptávka</a>
+  </nav>
+  <button id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+
+<main id="obsah">
+
+<section class="hero" id="uvod">
+  <div class="hero-text">
+    <h1>Kuchyně a&nbsp;nábytek na&nbsp;míru</h1>
+    <p>Kuchyně, skříně, stoly, postele a&nbsp;další interiérový nábytek z&nbsp;lamina.</p>
+    <div class="row">
+      <a class="btn" href="#poptavka">Nezávazně poptat</a>
+      <a class="link" href="#kuchyne">Prohlédnout nábytek</a>
+    </div>
+  </div>
+  <div class="hero-pic">
+    <img src="images/hero.jpg" alt="Tmavá kuchyň se skříňovou stěnou v dekoru ořechu, prosklenou vitrínou a ostrůvkem s lamelovým čelem" fetchpriority="high">
+    <span class="door l"></span><span class="door p"></span>
+  </div>
+</section>
+
+<section class="intro wrap">
+  <p class="big r">Vyrábíme nábytek z&nbsp;lamina. Snadno se udržuje, vybírat můžete z&nbsp;dekorů dřeva, kamene i&nbsp;čistých barev a&nbsp;každý kus děláme přesně na váš rozměr.</p>
+</section>
+
+<figure class="wide par"><img src="images/kuchyne/uvod.jpg" alt="Světlá kuchyň s bílým ostrůvkem a čtyřmi barovými židlemi" loading="lazy"></figure>
+<section class="product" id="kuchyne">
+  <div class="product-grid">
+    <div class="product-text">
+      <h2 class="r">Kuchyně</h2>
+      <p class="r">Linky, ostrůvky i&nbsp;vysoké skříně na míru vaší místnosti a&nbsp;spotřebičům.</p>
+      <a class="btn" href="#poptavka" data-zajem="Kuchyně">Poptat kuchyň</a>
+      <div class="arrows"><button type="button" class="prev" aria-label="Předchozí fotka"><svg viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" class="next" aria-label="Další fotka"><svg viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+    </div>
+    <!-- Další fotka = další <figure>. Soubory jsou v images/kuchyne/ -->
+    <div class="reel" tabindex="0" role="region" aria-label="Kuchyně: fotky realizací">
+      <figure><img src="images/kuchyne/1.jpg" width="1200" height="1800" alt="Dlouhá kuchyňská linka bez úchytek" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+      <figure><img src="images/kuchyne/2.jpg" width="1600" height="1067" alt="Tmavá kuchyň se skříňkami do stropu" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+      <figure><img src="images/kuchyne/3.jpg" width="1200" height="1600" alt="Kuchyň do U s tmavými dvířky" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="product stone" id="skrine">
+  <div class="product-grid">
+    <div class="product-text">
+      <h2 class="r">Skříně</h2>
+      <p class="r">Vestavné skříně, šatny a&nbsp;samostatné skříně. Police, tyče a&nbsp;zásuvky rozdělíme podle toho, co budete ukládat.</p>
+      <a class="btn" href="#poptavka" data-zajem="Skříň">Poptat skříň</a>
+      <div class="arrows"><button type="button" class="prev" aria-label="Předchozí fotka"><svg viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" class="next" aria-label="Další fotka"><svg viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+    </div>
+    <!-- Další fotka = další <figure>. Soubory jsou v images/skrine/ -->
+    <div class="reel" tabindex="0" role="region" aria-label="Skříně: fotky realizací">
+      <figure><img src="images/skrine/1.jpg" width="1500" height="1125" alt="Vestavná skříň s posuvnými dveřmi" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+      <figure><img src="images/skrine/2.jpg" width="1500" height="1148" alt="Šatna s policemi a zásuvkami" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+      <figure><img src="images/skrine/3.jpg" width="1500" height="2250" alt="Světlá otevřená šatna" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="product" id="stoly">
+  <div class="product-grid">
+    <div class="product-text">
+      <h2 class="r">Stoly</h2>
+      <p class="r">Jídelní, pracovní i&nbsp;konferenční stoly v&nbsp;rozměru, který potřebujete.</p>
+      <a class="btn" href="#poptavka" data-zajem="Stůl">Poptat stůl</a>
+      <div class="arrows"><button type="button" class="prev" aria-label="Předchozí fotka"><svg viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" class="next" aria-label="Další fotka"><svg viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+    </div>
+    <!-- Další fotka = další <figure>. Soubory jsou v images/stoly/ -->
+    <div class="reel" tabindex="0" role="region" aria-label="Stoly: fotky realizací">
+      <figure><img src="images/stoly/1.jpg" width="1500" height="1728" alt="Jídelní stůl se šesti židlemi" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+      <figure><img src="images/stoly/2.jpg" width="1500" height="1872" alt="Pracovní stůl u světlé stěny" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+      <figure><img src="images/stoly/3.jpg" width="1500" height="2000" alt="Bílý psací stůl s počítačem" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="product stone" id="postele">
+  <div class="product-grid">
+    <div class="product-text">
+      <h2 class="r">Postele</h2>
+      <p class="r">Postele na běžné i&nbsp;atypické matrace. K&nbsp;nim noční stolky ve stejném dekoru.</p>
+      <a class="btn" href="#poptavka" data-zajem="Postel">Poptat postel</a>
+      <div class="arrows"><button type="button" class="prev" aria-label="Předchozí fotka"><svg viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" class="next" aria-label="Další fotka"><svg viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+    </div>
+    <!-- Další fotka = další <figure>. Soubory jsou v images/postele/ -->
+    <div class="reel" tabindex="0" role="region" aria-label="Postele: fotky realizací">
+      <figure><img src="images/postele/1.jpg" width="1500" height="1000" alt="Nízká postel s dřevěným rámem" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+      <figure><img src="images/postele/2.jpg" width="1500" height="1125" alt="Postel s tmavým obkladem za čelem" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+      <figure><img src="images/postele/3.jpg" width="1500" height="1000" alt="Postel s nočním stolkem" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="product" id="interier">
+  <div class="product-grid">
+    <div class="product-text">
+      <h2 class="r">Interiérový nábytek</h2>
+      <p class="r">Televizní stěny, knihovny, předsíně, koupelnové skříňky a&nbsp;další kusy, které v&nbsp;obchodě v&nbsp;pravém rozměru neseženete.</p>
+      <a class="btn" href="#poptavka" data-zajem="Interiérový nábytek">Poptat nábytek</a>
+      <div class="arrows"><button type="button" class="prev" aria-label="Předchozí fotka"><svg viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" class="next" aria-label="Další fotka"><svg viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+    </div>
+    <!-- Další fotka = další <figure>. Soubory jsou v images/interier/ -->
+    <div class="reel" tabindex="0" role="region" aria-label="Interiérový nábytek: fotky realizací">
+      <figure><img src="images/interier/1.jpg" width="1500" height="1000" alt="Závěsná sestava polic a skříněk" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+      <figure><img src="images/interier/2.jpg" width="1500" height="1038" alt="Knihovna přes celou stěnu" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+      <figure><img src="images/interier/3.jpg" width="1500" height="994" alt="Závěsná koupelnová skříňka" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="colors" id="barvy">
+  <div class="boards" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="colors-text">
+    <h2 class="r">Barvu vyberte ze&nbsp;vzorníku Egger</h2>
+    <p class="r">Lamino odebíráme od výrobce Egger. Projděte si jeho dekory a&nbsp;struktury a&nbsp;číslo toho, který se vám líbí, nám napište do poptávky.</p>
+    <a class="btn" href="https://www.egger.com/cs/vyroba-nabytku-a-interierovy-design/kolekce-dekorativnich-materialu/povrchy-s-charakterem?country=CZ" target="_blank" rel="noopener">Otevřít vzorník Egger</a>
+    <p class="small">Desky na této stránce jsou jen ilustrační.</p>
+  </div>
+</section>
+
+<section class="process" id="postup">
+  <figure class="par"><img src="images/dilna.jpg" alt="Truhlář v dílně řeže dřevěný díl na pokosové pile" loading="lazy"><figcaption>Náhledová fotka</figcaption></figure>
+  <div class="steps">
+    <h2 class="r">Od zaměření po montáž</h2>
+    <ol id="steps">
+      <li><h3>Schůzka a&nbsp;zaměření</h3><p>Změříme prostor a&nbsp;probereme, co od nábytku čekáte.</p></li>
+      <li><h3>Návrh, dekor a&nbsp;cena</h3><p>Domluvíme podobu nábytku, vyberete dekor a&nbsp;dostanete cenu.</p></li>
+      <li><h3>Výroba v&nbsp;dílně</h3><p>Po odsouhlasení návrhu nábytek vyrobíme na dohodnutý rozměr.</p></li>
+      <li><h3>Montáž</h3><p>Nábytek na místě usadíme a&nbsp;seřídíme.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="ask" id="poptavka">
+  <div class="wrap ask-grid">
+    <div class="ask-text">
+      <h2 class="r">Napište nám, co&nbsp;plánujete</h2>
+      <p class="r">Stačí pár vět a&nbsp;přibližné rozměry. Fotka místa nebo půdorys nám pomůže odhadnout cenu přesněji.</p>
+      <address>
+        <!-- Doplnit: <a href="tel:+420…">…</a> a <a href="mailto:…">…</a> -->
+        <span>Telefon: doplníme</span>
+        <span>E-mail: doplníme</span>
+        <span>Adresa dílny: doplníme</span>
+      </address>
+    </div>
+
+    <form id="form" novalidate>
+      <fieldset id="kinds" aria-describedby="kinds-err">
+        <legend>O co máte zájem?</legend>
+        <div class="chips">
+          <label><input type="checkbox" id="k-kuchyne" name="zajem" value="Kuchyně"><span>Kuchyně</span></label>
+          <label><input type="checkbox" id="k-skrine" name="zajem" value="Skříň"><span>Skříň</span></label>
+          <label><input type="checkbox" id="k-stoly" name="zajem" value="Stůl"><span>Stůl</span></label>
+          <label><input type="checkbox" id="k-postele" name="zajem" value="Postel"><span>Postel</span></label>
+          <label><input type="checkbox" id="k-interier" name="zajem" value="Interiérový nábytek"><span>Interiérový nábytek</span></label>
+        </div>
+        <p class="err" id="kinds-err"></p>
+      </fieldset>
+      <div class="f full"><label for="zprava">Popis a&nbsp;přibližné rozměry</label><textarea id="zprava" name="zprava" rows="4" placeholder="Např. kuchyň do L, 3,2 × 2,4 m, s ostrůvkem"></textarea><p class="err"></p></div>
+      <div class="f full"><label for="dekor">Dekor Egger <small>(nepovinné)</small></label><input id="dekor" name="dekor" placeholder="Číslo nebo název dekoru"></div>
+      <div class="f"><label for="misto">Místo realizace</label><input id="misto" name="misto" autocomplete="address-level2" placeholder="Obec nebo PSČ"></div>
+      <div class="f"><label for="termin">Kdy byste chtěli hotovo</label>
+        <select id="termin" name="termin"><option>Zatím nevím</option><option>Do 3 měsíců</option><option>Do půl roku</option><option>Později</option></select></div>
+      <div class="f"><label for="jmeno">Jméno</label><input id="jmeno" name="jmeno" autocomplete="name" required><p class="err"></p></div>
+      <div class="f"><label for="telefon">Telefon <small>(nepovinné)</small></label><input id="telefon" name="telefon" type="tel" autocomplete="tel"></div>
+      <div class="f"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required><p class="err"></p></div>
+      <div class="f"><label for="prilohy">Fotky nebo půdorys <small>(nepovinné)</small></label>
+        <div class="drop"><input id="prilohy" name="prilohy" type="file" multiple accept="image/*,.pdf"><span id="prilohy-txt">Vybrat soubory</span></div></div>
+      <div class="full send">
+        <button class="btn" id="odeslat">Odeslat poptávku</button>
+        <p>Údaje použijeme jen k&nbsp;vyřízení vaší poptávky.</p>
+      </div>
+      <p class="full status" id="status" role="status" tabindex="-1"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#uvod">Truhlářství Lukáš Krouský</a>
+    <p class="note">Návrh webu. Fotografie jsou náhledové (Unsplash), nejde o&nbsp;realizace firmy.</p>
+  </div>
+</footer>
+
+<script src="js/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
